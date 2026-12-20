@@ -74,9 +74,10 @@ Akuisisi data > crop objek dari bounding box dan split per gambar asli (70/15/15
 - **Instalasi TensorFlow gagal:** gunakan Python 3.10 sampai 3.12 (TensorFlow belum mendukung semua versi Python terbaru).
 - **Prediksi tampak salah pada foto utuh:** potong area tomat dengan slider (lihat batasan di atas).
 
-## Anggota kelompok
+### Kelompok 13
 
-Kelompok 13
-Abd. Based|230441100055
-Aditya|230441100138
-Muhammad Alvinas Zidan|230441100158
+| Nama | NIM |
+| :--- | :--- |
+| Abd. Based | 230441100055 |
+| Aditya | 230441100138 |
+| Muhammad Alvinas Zidan | 230441100158 |
