@@ -1,0 +1,4 @@
+Model,Akurasi,Precision,Recall,F1-score
+HSV + SVM (baseline),0.9403,0.9422,0.9422,0.9403
+CNN (buatan sendiri),0.9925,0.9923,0.9929,0.9925
+MobileNetV2 (transfer learning),0.9925,0.993,0.9922,0.9925

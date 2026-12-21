@@ -1,0 +1,11 @@
+Model,File,Asli,Prediksi,Confidence,S_mean,V_mean,Rasio_merah,Rasio_hijau
+HSV + SVM,riped_tomato_74_12.jpg,unriped,riped,,203.0,136.0,0.054,0.009
+HSV + SVM,unriped_tomato_2_0.jpg,unriped,riped,,177.5,193.0,0.0,0.051
+HSV + SVM,unriped_tomato_2_1.jpg,unriped,riped,,146.2,206.3,0.148,0.0
+HSV + SVM,unriped_tomato_2_2.jpg,unriped,riped,,167.4,208.3,0.0,0.025
+HSV + SVM,unriped_tomato_2_3.jpg,unriped,riped,,175.8,195.2,0.0,0.008
+HSV + SVM,unriped_tomato_2_4.jpg,unriped,riped,,171.5,179.6,0.073,0.016
+HSV + SVM,unriped_tomato_2_5.jpg,unriped,riped,,167.6,202.0,0.036,0.014
+HSV + SVM,riped_tomato_74_8.jpg,riped,unriped,,216.8,133.1,0.0,0.094
+CNN,riped_tomato_74_12.jpg,unriped,riped,0.631,203.0,136.0,0.054,0.009
+MobileNetV2,riped_tomato_74_9.jpg,riped,unriped,0.984,197.7,136.9,0.002,0.0
